@@ -37,7 +37,7 @@ export function Footer() {
               Engineering premium rubber solutions for the world's most demanding industries since 2017.
             </p>
             <div className="flex gap-4">
-              <a href="sms:+918691927774" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-500 hover:bg-blue-600 hover:text-white transition-all" title="SMS">
+              <a href="https://wa.me/918691927774" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-500 hover:bg-green-600 hover:text-white transition-all" title="WhatsApp">
                 <MessageCircle size={18} />
               </a>
               <a href="https://www.linkedin.com/in/raj-rubber-works-472984149/" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-slate-500 hover:bg-blue-700 hover:text-white transition-all" title="LinkedIn">

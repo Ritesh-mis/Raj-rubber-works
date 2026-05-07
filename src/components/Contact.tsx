@@ -14,7 +14,7 @@ export function Contact() {
     const smsMessage = `Inquiry: ${name} from ${company}. Requirement: ${message}`;
     
     // Create the SMS URL
-    const smsUrl = `sms:+918691927774?body=${encodeURIComponent(smsMessage)}`;
+    const smsUrl = `sms:+917058740913?body=${encodeURIComponent(smsMessage)}`;
     
     window.location.href = smsUrl;
   };
@@ -148,8 +148,10 @@ export function Contact() {
                     <Send size={16} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                   </button>
                   <a 
-                    href="sms:+918691927774" 
-                    className="flex-shrink-0 w-14 h-14 bg-blue-500/10 hover:bg-blue-500 text-blue-500 hover:text-white rounded-sm border border-blue-500/20 flex items-center justify-center transition-all group" title="Send SMS (+91 86919 27774)"
+                    href="https://wa.me/918691927774" 
+                    target="_blank" 
+                    rel="noreferrer"
+                    className="flex-shrink-0 w-14 h-14 bg-[#25D366]/10 hover:bg-[#25D366] text-[#25D366] hover:text-white rounded-sm border border-[#25D366]/20 flex items-center justify-center transition-all group" title="Chat on WhatsApp (+91 86919 27774)"
                   >
                     <MessageCircle size={24} className="group-hover:scale-110 transition-transform" />
                   </a>
