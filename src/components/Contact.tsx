@@ -105,7 +105,7 @@ export function Contact() {
                       name="name"
                       required
                       className="w-full bg-[#0A0A0B] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all font-mono text-sm" 
-                      placeholder="John" 
+                      placeholder="Enter your name" 
                     />
                   </div>
                   <div>
@@ -125,7 +125,7 @@ export function Contact() {
                     name="email"
                     required
                     className="w-full bg-[#0A0A0B] border border-white/10 rounded-sm px-4 py-3 text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all font-mono text-sm" 
-                    placeholder="john@example.com" 
+                    placeholder="name@example.com" 
                   />
                 </div>
                 <div>
